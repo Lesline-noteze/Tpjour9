@@ -1,0 +1,12 @@
+<form class="conexion" ((ngSubmit)="connecter()")>
+    <h1>CONNEXION</h1>
+    <div class="bloc">
+        <label>Email</label>
+        <input type="email" [(ngModel)]="user.email">
+    </div>
+    <div class="bloc">
+        <label>password</label>
+        <input type="text" [(ngModel)]="user.password">
+    </div>
+    <button type="submit">Se connecter</button>
+</form>
